@@ -1,0 +1,12 @@
+[
+  {"name": "Thabo", "surname": "Mokoena", "birth_month": 3, "birth_year": 1996, "age": 30},
+  {"name": "Naledi", "surname": "Dube", "birth_month": 4, "birth_year": 1994, "age": 32},
+  {"name": "Sipho", "surname": "Nkosi", "birth_month": 3, "birth_year": 2004, "age": 22},
+  {"name": "Ayesha", "surname": "Khan", "birth_month": 6, "birth_year": 1992, "age": 34},
+  {"name": "Lerato", "surname": "Mokoena", "birth_month": 12, "birth_year": 1994, "age": 32},
+  {"name": "Kabelo", "surname": "Peters", "birth_month": 4, "birth_year": 1995, "age": 31},
+  {"name": "Amahle", "surname": "Zulu", "birth_month": 10, "birth_year": 2019, "age": 7},
+  {"name": "Zanele", "surname": "Mokoena", "birth_month": 5, "birth_year": 2025, "age": 1},
+  {"name": "Bulelwa", "surname": "Sotobe", "birth_month": 10, "birth_year": 2025, "age": 1},
+  {"name": "Jason", "surname": "Dube", "birth_month": 7, "birth_year": 1999, "age": 27}
+]
