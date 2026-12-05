@@ -1,2 +1,3 @@
 # people-search-pandas
 A simple people database built with Python + pandas. Search, add, delete and show all people from JSON.
+- chart.py - See charts of ages and birth months with matplotlib
